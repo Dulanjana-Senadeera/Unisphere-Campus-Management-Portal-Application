@@ -16,3 +16,6 @@ Note: This will impact Vite dev & build performances.
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+<img width="401" height="355" alt="image" src="https://github.com/user-attachments/assets/58ce6262-9318-4147-84cb-fbc54af497b0" />
+<img width="326" height="410" alt="image" src="https://github.com/user-attachments/assets/1244dad5-406c-4786-b391-2483aa3bfa72" />
+<img width="419" height="407" alt="image" src="https://github.com/user-attachments/assets/566fe3bd-9fe7-4c51-af04-b0a52c201dff" />
